@@ -37,7 +37,7 @@
 
 2. commit
     - 변경 사항을 작은 단위로 자주 커밋한다.
-    - 커밋 컨벤션을 참고하여 작성한다.
+    - [커밋 컨벤션](https://github.com/f-lab-edu/toss-invest-clone/wiki/%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98)을 참고하여 작성한다.
 
 3. Pull Request 생성 및 리뷰 받기
     - 기능 개발이 완료되면, Pull Request를 생성하여 리뷰를 요청한다.
