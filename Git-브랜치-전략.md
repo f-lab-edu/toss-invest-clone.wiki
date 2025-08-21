@@ -13,7 +13,7 @@
 3. **feature**
     - 새로운 기능 개발을 위한 브랜치
     - `develop` 브랜치에서 분기하며, 기능 개발이 완료되면 다시 `develop` 브랜치로 병합
-    - 브랜치명은 `feat/기능명` 으로 지정 ex) feat/user-auth
+    - 브랜치명은 `feat/이슈번호-기능명` 으로 지정 ex) feat/1-user-auth
 
 4. **release**
     - 배포 준비를 위한 브랜치
@@ -24,7 +24,7 @@
 5. **hotfix**
     - 긴급 버그 수정을 위한 브랜치
     - `main` 브랜치에서 분기하며, `main`과 `develop` 브랜치에 동시에 병합
-    - 브랜치명은 `hotfix/버그이름`과 같이 지정 ex) hotfix/critical-bug-on-login
+    - 브랜치명은 `hotfix/이슈번호-버그이름`과 같이 지정 ex) hotfix/2-critical-bug-on-login
 
 <br>
 
